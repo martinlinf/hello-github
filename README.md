@@ -9,7 +9,7 @@ A tiny starter project — created to ship a first pull request with Claude Code
 
 ## Installation
 
-No dependencies are requried. Clone the repo and you're ready to go:
+No dependencies are required. Clone the repo and you're ready to go:
 
 ```sh
 git clone <your-repo-url>
